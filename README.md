@@ -117,5 +117,5 @@ Employee_Attrition_Prediction/
 5. Use DAX measures and visuals as shown in the project steps.  
 
 ## 👨‍💻 Author
-**Khaja Ahmed**  
+**Khaja Siddique Ahmed**  
 Data Analyst | Power BI Developer | ML Enthusiast  
